@@ -2,4 +2,4 @@
 
 ## Semana 6
 
-## [Pros/Contras](Pros/Contras)
+## [Pros/Contras](https://github.com/joancolina819/ProyectoRegresionS6/wiki/Pros-Contras)
